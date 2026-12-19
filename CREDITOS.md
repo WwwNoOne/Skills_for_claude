@@ -1,8 +1,6 @@
 # Créditos y licencias
 
-Todo el contenido de `skills/` proviene de repositorios públicos de terceros. Este almacén solo
-reúne y reorganiza esos skills; **la autoría es de sus autores originales**. Los textos completos de
-las licencias están en [`LICENCIAS/`](LICENCIAS/).
+Este almacén reúne skills propios (creados para cubrir Web, App, Godot, Unity, Game Design, Audio y Google Antigravity) y skills de repositorios públicos de terceros reorganizados y unificados por dominio. **La autoría del contenido de terceros pertenece a sus autores originales.** Los textos completos de las licencias están en [`LICENCIAS/`](LICENCIAS/).
 
 | Repositorio | Autor | Licencia | Qué se incluyó |
 |---|---|---|---|

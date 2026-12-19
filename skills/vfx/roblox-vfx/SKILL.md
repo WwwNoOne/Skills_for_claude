@@ -1,9 +1,27 @@
 ---
 name: roblox-vfx
-description: Build Roblox VFX to a pro standard headlessly - anime-style moves, slashes, beams, impacts, auras, ultimates, summons - authored as effect definitions you can judge frame by frame in a browser simulator of Roblox's own VFX instances, with a generated library of 2,000+ original textures, Blender meshes for anything the effect IS (weapons, creatures, craters, debris), a polish pass, a pre-recording gate and a hit system that makes the target react like a body, then exported as a Studio kit. Also harvests free Creator Store VFX packs you have taken into your own account into a searchable library of portable JSON recipes and emits them as a Luau runtime module (VFXKit). No harvested effects ship. Use whenever the user wants a Roblox particle effect, explosion, aura, hit effect, fire, smoke, sparks, magic or anime move made rather than dragged in by hand, wants effects that look professional rather than generic, wants to build a reusable VFX library from packs they own, or asks why their ParticleEmitter is invisible, never stops, or looks nothing like it did in the pack they copied it from.
+description: >-
+  Master Roblox VFX skill combining: (1) headless pro-grade anime/combat VFX authoring with a
+  browser frame-by-frame simulator, 2,000+ generated textures, Blender VFX meshes, and HitSystem,
+  (2) harvesting free Creator Store VFX packs into portable JSON recipes + VFXKit Luau module, and
+  (3) direct Roblox Studio MCP VFX crafting (particles, beams, trails, slashes, spells, auras,
+  flipbooks, camera/world effects). Use whenever creating, designing, or debugging Roblox VFX.
 ---
 
-# Roblox VFX, headless
+# Roblox VFX (Master Skill)
+
+## Three Routes
+
+1. **Author (Headless Browser Sim — below)**: Design pro-grade moves/slashes/beams/auras/ultimates, judge frame by frame in the browser sim, export a Studio kit.
+2. **Harvest (below)**: Extract emitters from free packs you own into JSON recipes and a reusable `VFXKit` Luau module.
+3. **Direct Studio MCP Crafting**: Load references from `references/studio-mcp/` on demand:
+   - [workflow.md](./references/studio-mcp/workflow.md) — MCP VFX entry point & checklist
+   - [vfx-design.md](./references/studio-mcp/vfx-design.md) & [vfx-craft.md](./references/studio-mcp/vfx-craft.md) — layering, timing, silhouettes, color palettes
+   - [vfx-motion.md](./references/studio-mcp/vfx-motion.md) & [vfx-mesh-shapes.md](./references/studio-mcp/vfx-mesh-shapes.md) — mesh VFX, trails, slashes, beams
+   - [vfx-camera-world.md](./references/studio-mcp/vfx-camera-world.md) — hitstop, camera shake, lighting, post-processing
+   - [tools.md](./references/studio-mcp/tools.md) — Studio MCP tool patterns
+
+---
 
 > **First time on this machine?** Read `LOCAL.md` in this folder. If it does not exist, run the
 > `roblox-skills-setup` skill (or copy `LOCAL.template.md` to `LOCAL.md` and fill it in).
